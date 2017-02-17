@@ -1,6 +1,6 @@
 **Target User**
 
-The target user is a standard computer user between the ages of 12 and 60. The target user is familiar with computers and web applications, has functional motor skills, lacks any debilitating ocular issues, and can read competently. 
+The target user is a standard computer user between the ages of 12 and 60. The target user is familiar with computers and web applications, has functional motor skills, lacks any debilitating ocular issues, can read competently, and has basic internet connection. 
 
 
 **Target Platform**
